@@ -1,7 +1,2 @@
 .DS_Store
-compiled/
-/doc/
-*~
-*.bak
-\#*
-.\#*
+node_modules/
